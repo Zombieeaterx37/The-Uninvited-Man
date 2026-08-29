@@ -1,0 +1,237 @@
+.viewport{
+    color: rgb(0, 0, 0);
+    background-color: rgb(44, 41, 41);
+    width: 1920px;
+    height: 1080px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.game{
+    position:absolute;
+    margin: 0 auto;
+    width: 1920px;
+    height: 1080px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.gameUI{
+    position:absolute;
+    margin: 0 auto;
+    width: 1920px;
+    height: 1080px;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.leftArrow {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(180deg);
+    background-image: url("textures/Arrow.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 200px;
+    height: 500px;
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.rightArrow {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-image: url("textures/Arrow.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     width: 200px;
+    height: 500px;
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.upArrow {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-30%) rotate(-90deg);
+    background-image: url("textures/Arrow.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 200px;
+    height: 500px;
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.downArrow {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 30%) rotate(90deg);
+    background-image: url("textures/Arrow.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 200px;
+    height: 500px;
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.refillBatteries {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 300px;
+    height: 75px;
+    background-color: white;
+    font-size: xx-large;
+    font-weight: 600;
+    border-radius: 15px;
+    border-color: black;
+    border-width: 5px;
+}
+
+.flashlight{
+    position:  absolute;
+    width: 1920px;
+    height: 1080px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.batteryLabel{
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    width: 300px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size:xx-large;
+    background: transparent;
+}
+
+.jumpscare{
+    position: absolute;
+    width: 1920px;
+    height: 1080px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.jumpscareTexture{
+    position: absolute;
+    width: 1920px;
+    height: 1080px;
+}
+
+.debug{
+    position: absolute;
+    color: white;
+    background-color: black;
+    left: 25px;
+    top: 25px;
+    font-size: xx-large;
+    font-weight: 500;
+}
+
+.map {
+    position: absolute;
+    right: -100px;
+    bottom: -100px;
+    width: 500px;
+    height: 500px;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.startButton{
+    position: absolute;
+    color:black;
+    font-size:3rem;
+    font-weight: 600;
+    background-color: transparent;
+    border-color: transparent;
+    left: 15px;
+    top: 200px;
+    width: 500px;
+    height: 75px;
+}
+
+.difficultyButton{
+    position: absolute;
+    color:black;
+    font-size:3rem;
+    font-weight: 600;
+    background-color: transparent;
+    border-color: transparent;
+    left: 15px;
+    top: 300px;
+    width: 500px;
+    height: 75px;
+}
+
+.fullscreenButton{
+    position: absolute;
+    color:black;
+    font-size:3rem;
+    font-weight: 600;
+    background-color: transparent;
+    border-color: transparent;
+    left: 15px;
+    top: 400px;
+    width: 500px;
+    height: 75px;
+}
+
+.helpLabel{
+    position: absolute;
+    font-size: xx-large;
+    font-weight: 500;
+    width: 500px;
+    height: 300px;
+    left: 50px;
+    top: 500px;
+}
+
+.star{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    bottom: 25px;
+    background-color: transparent;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.title{
+    position: absolute;
+    width: 900px;
+    height: 100px;
+    top: 40px;
+    left: 40px;
+    color: black;
+    font-size: 6rem;
+    font-weight: 600;
+}

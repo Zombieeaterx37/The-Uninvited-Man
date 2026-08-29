@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Uninvited Man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game" id="game">
+        <!--  Game Background  -->
+        <canvas id="viewport" class="viewport" width="1920" height="1080"></canvas>
+        <!--  Game UI div  -->
+        <div id="gameUI" class="gameUI">
+            <button class="leftArrow"></button>
+            <button class="rightArrow"></button>
+            <button class="upArrow"></button>
+            <button class="downArrow"></button>
+            <button class="refillBatteries">Refill Batteries</button>
+            <label id="debug" class="debug"></label>
+            <img src="textures/LightCircle.svg" class="flashlight" id="flashlight"></img>
+            <label class="batteryLabel" id="batteryLabel">Battery: 100%</label>
+            <img src="textures/Map.png" class="map"></img>
+        </div>
+        <!--  Main Menu div  -->
+        <div class="mainMenu" id="mainMenu">
+            <label class="title">The Uninvited Man</label>
+            <button id="startButton" class="startButton">Start</button>
+            <button id="difficultyButton" class="difficultyButton">Difficulty: easy</button>
+            <button id="fullscreenButton" class="fullscreenButton">Fullscreen</button>
+            <p class="helpLabel">
+                Your goal is to survive long enough for the police to arrive. F to use flashlight. E to close doors/windows. When you hear knocking when by a door then close it if you do not hear knocking then use your flashight, this will make the intruder go away. Batteries can be found in the kitchen. Do not let him get into your room or he will cut the power. (This game is meant to be played in 1920x1080.)
+            </p>
+            <img id="star1" src="textures/Star.png" class="star" style="left: 25px;"></img>
+            <img id="star2" src="textures/Star.png" class="star" style="left: 125px;"></img>
+            <img id="star3" src="textures/Star.png" class="star" style="left: 225px;"></img>
+            <img id="star4" src="textures/Star.png" class="star" style="left: 325px;"></img>
+        </div>
+        <!--  Jumpscare div  -->
+        <div id="jumpscare" class="jumpscare">
+            <img src="textures/Intruder.png" class="jumpscareTexture">
+        </div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
